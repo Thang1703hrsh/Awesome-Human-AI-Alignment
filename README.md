@@ -232,8 +232,8 @@ hai-align prepare distillation dckd \
 ### Collection coverage
 
 - **172 representative assignments** covering **167 citation keys** in the compact figure, before alias normalization.
-- **598 collection assignments** across 23 terminal branches; repeated placement is intentional.
-- **451 unique normalized works** are linked from the collection.
+- **599 collection assignments** across 23 terminal branches; repeated placement is intentional.
+- **452 unique normalized works** are linked from the collection.
 - **6 cross-cutting surveys** are listed separately after the branch collection.
 
 ### Cross-cutting descriptors
@@ -636,7 +636,7 @@ Papers are sorted by year, newest first, within each branch. Each entry gives th
 |---|---|---:|
 | Training-Time Alignment | [Reward & Verifier Modeling](#reward-verifier-modeling) | 27 |
 | Training-Time Alignment | [Supervised Alignment](#supervised-alignment) | 22 |
-| Training-Time Alignment | [Preference Optimization](#preference-optimization) | 50 |
+| Training-Time Alignment | [Preference Optimization](#preference-optimization) | 51 |
 | Training-Time Alignment | [Reinforcement Learning](#reinforcement-learning) | 32 |
 | Training-Time Alignment | [Alignment Distillation](#alignment-distillation) | 9 |
 | Inference-Time Alignment | [Steering, Search & Refinement](#steering-search-refinement) | 31 |
@@ -707,8 +707,9 @@ Papers are sorted by year, newest first, within each branch. Each entry gives th
 
 <a id="preference-optimization"></a>
 
-#### Preference Optimization (50)
+#### Preference Optimization (51)
 
+- **Chunks as Arms: Multi-Armed Bandit-Guided Sampling for Long-Context LLM Preference Optimization**. *Shaohua Duan, Pengcheng Huang, Xinze Li, Zhenghao Liu, Xiaoyuan Yi, Yukun Yan, Shuo Wang, Yu Gu, Ge Yu, Maosong Sun*. [[Paper]](https://aclanthology.org/2026.acl-long.161/) [[PDF]](https://aclanthology.org/2026.acl-long.161.pdf) ![](https://img.shields.io/badge/year-2026-red) <!-- duan2026longmabpo -->
 - **Causal Direct Preference Optimization for Language Model Alignment**. *Uyen Le, Thin Nguyen, Toan Nguyen, Toan Doan, Trung Le, Bac Le*. [[Paper]](https://aclanthology.org/2026.findings-eacl.58/) [[PDF]](https://aclanthology.org/2026.findings-eacl.58.pdf) ![](https://img.shields.io/badge/year-2026-red) <!-- le2026causaldpo -->
 - **Keep the Best, Forget the Rest: Reliable Alignment with Order-Aware Preference Optimization**. *Jiahui Zhu, Yuanjie Shi, Xiyue Peng, Xin Liu, Yan Yan, Honghao Wei*. [[Paper]](https://proceedings.iclr.cc/paper_files/paper/2026/hash/bd5dd89a1a2f49ec1bdbbf5c1b5be9c4-Abstract-Conference.html) [[PDF]](https://proceedings.iclr.cc/paper_files/paper/2026/file/bd5dd89a1a2f49ec1bdbbf5c1b5be9c4-Paper-Conference.pdf) ![](https://img.shields.io/badge/year-2026-red) <!-- zhu2026rappo -->
 - **Mitigating Mismatch within Reference-based Preference Optimization**. *Suqin Yuan, Xingrui Yu, Jiyang Zheng, Lei Feng, Dadong Wang, Ivor Tsang, Tongliang Liu*. [[Paper]](https://proceedings.iclr.cc/paper_files/paper/2026/hash/cd062f8003e38f55dcb93df55b2683d6-Abstract-Conference.html) [[PDF]](https://proceedings.iclr.cc/paper_files/paper/2026/file/cd062f8003e38f55dcb93df55b2683d6-Paper-Conference.pdf) ![](https://img.shields.io/badge/year-2026-red) <!-- yuan2026hypo -->
